@@ -75,9 +75,40 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 
 ***Auth Styling Complete***<br>
 **User Story**<br>
-As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. **NOTE**: Specific style choices are up to you. Butuse common sense given your time, ability and wireframes.<br>
+As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes.<br>
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately.
 
 ## Collections
-***
+***View list of collections***<br>
+**User Story**<br>
+As a logged in User, I can navigate to the `/collections` page and see a list of available collections for me to explore laid out in cards so that I can find a collection to enjoy. If I click on any of those cards, I will be taken to the page for that specific collection.<br>
+**Acceptance Criteria**
+- [ ] Each available collection on the platform has a card displaying its information (preview image, name, description snippet)
+- [ ] Clicking on the card for a collection redirects to the page for that collection
+
+***Make custom collections***<br>
+**User Story**<br>
+As a logged in User, I can click on a link on the `/collections` page that will bring me to a form to fill out for creating a new collection. After I submit this form, a new collection with the given name, description, and preview image will be created so that I can share my content with the community. I will then be redirected to the page for that collection. The banner image for my new collection will be a default stock banner image so that I can change it to my preferences later.<br>
+**Acceptance Criteria**
+- [ ] There is a link on the collections page that redirects to a collection creation form.
+- [ ] There are fields for name, description, and an image upload field for preview image.
+- [ ] Preview image provides an image preview when uploaded
+- [ ] Banner image is a default stock image.
+- [ ] Submission creates a collection with the submitted information, and redirects to that collection's page.
+
+***Change existing collections***<br>
+**User Story**<br>
+As a logged in User, I can navigate to the page for any collection that I own and there will be a link to make changes to my collection. If I follow that link there will be a form where I can change the name, description, preview image, or delete my collection so that I can update or remove my collection if I need to. I can also change the banner image of my collection at any time from the collection page itself.<br>
+**Acceptance Criteria**
+- [ ] Collections that I own have an edit link to change the title, description, preview image, or delete the collection.
+- [ ] Collections that I own have a button to click to upload a new banner image for the collection.
+- [ ] Collections that I do not own do not have an edit link.
+- [ ] Collections that I do not own do not have a change banner image button.
+
+***View collection pages***<br>
+**User Story**<br>
+As a logged in User, I can view the page for any specific collection which will display the banner image, title, and description of this collection so that I can decide if I would like to explore this collection or not.<br>
+**Acceptance Criteria**
+- [ ] Each individual collection has its own collection page
+- [ ] The individual collection page displays the banner image, title, and description of that collection.
