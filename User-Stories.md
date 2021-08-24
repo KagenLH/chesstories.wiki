@@ -80,3 +80,4 @@ As a User, I would like to see at least basic styling on the signup and login fo
 - [ ] Sign up and Login forms have been styled appropriately.
 
 ## Collections
+***
