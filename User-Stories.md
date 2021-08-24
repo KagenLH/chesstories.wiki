@@ -112,3 +112,40 @@ As a logged in User, I can view the page for any specific collection which will 
 **Acceptance Criteria**
 - [ ] Each individual collection has its own collection page
 - [ ] The individual collection page displays the banner image, title, and description of that collection.
+
+## Games
+***Explore games***<br>
+**User Story**<br>
+As a logged in User I can explore chess games contained within collections move by move so that I can enjoy educational/historical chess games in a natural progression.<br>
+**Acceptance Criteria**
+- [ ] Collections provide an entry point into their associated games via a "start collection" type of button
+- [ ] Each game has a page with a board to view the game on
+- [ ] Each game's page provides links to the previous and next game in the collection it belongs to
+- [ ] Each game starts at the starting position
+- [ ] Each game provides arrows to move the game ahead by one move or back by one move.
+
+***Upload games to collections***<br>
+**User Story**<br>
+As a logged in User on the page of a collection that I own, I can click on a link to add a game to my collection so that I can fill my collections with the games that I want.<br>
+**Acceptance Criteria**
+- [ ] Collections that are owned by the user have a link to add a game
+- [ ] The "add game" link directs the user to a form to add their game
+- [ ] Submitting the form with valid information successfully saves the game to the collection
+- [ ] Submitting the form with invalid information displays validation errors about what is wrong with the input data
+
+***Remove games from collections***<br>
+**User Story**<br>
+As a logged in User on the page of a collection that I own, I can click on a button that will change the view of the collection page to a table showing the games in my collection. From this collection, I can click on an icon to delete any game from the collection so that I can remove games that I no longer want in that collection.<br>
+**Acceptance Criteria**
+- [ ] Collections that are owned by the user have a button that changes the default collection details component into a table showing the games that belong to that collection
+- [ ] There is a delete game icon for each game on the table
+- [ ] Clicking on the delete game icon removes the game from the collection
+
+***Changing existing games in collections***<br>
+**User Story**<br>
+As a logged in User on the page of a collection that I own, I can click on a button that will change the view of the collection page to a table showing the games in my collection. From this collection, I can click on any of the games in the table and I will be redirected to a page for editing that particular game. The edit page will render a form that I can submit to make changes to the game so that I can change the details of any game inside my collections if the need arises.
+**Acceptance Criteria**
+- [ ] Collections that are owned by the user have a button that changes the default collection details component into a table showing the games that belong to that collection
+- [ ] Each game on the table is a link to a form for making changes to that game
+- [ ] Submitting the edit game form with valid data saves the new game information to the existing game
+- [ ] Submitting the edit game form without valid data results in the presentation of validation errors that describe the problem with the input data.
