@@ -1,0 +1,1 @@
+![ChesStories DB Schema](https://i.ibb.co/sCJbWSd/Ches-Stories-DB-Schema.png)
