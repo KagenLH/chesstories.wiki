@@ -1,4 +1,4 @@
-#### Note on the format of the routes
+### Note on the format of the routes
 All API routes in the application are prefixed with `/api` and it can be assumed on all of the routes that follow that this should be prepended to the route in question. Each route may return different types of information when the request is successful, but all failed requests will be answered with an object containing an array of errors. This can always be assumed to be the case for failed requests.
 
 # API Routes
